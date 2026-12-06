@@ -30,7 +30,7 @@ a{color:inherit}
 .hamb{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
 
 /* Hero */
-.hero{position:relative;color:var(--branco);background:#000 url("img/hero.jpg") center/cover no-repeat;min-height:640px;display:flex;align-items:center}
+.hero{position:relative;color:var(--branco);background:url("/img/hero.jpg") center/cover no-repeat,radial-gradient(ellipse at 80% 40%,#3a2c0e 0%,#0a0a0a 60%);background-color:#000;min-height:640px;display:flex;align-items:center}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.75) 45%,rgba(0,0,0,.25) 100%)}
 .hero .wrap{position:relative;padding-top:80px;padding-bottom:80px}
 .selo{display:inline-block;border:1px solid rgba(207,160,63,.5);color:var(--ouro2);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:22px}
@@ -60,7 +60,7 @@ section{padding:88px 0}
 .produtos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .prod{background:#fff;border:1px solid #e8e5dd;border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
 .prod:hover{box-shadow:0 18px 40px rgba(0,0,0,.10);transform:translateY(-3px)}
-.prod .foto{aspect-ratio:4/3;background:#111 center/cover no-repeat}
+.prod .foto{aspect-ratio:4/3;background-image:var(--img),linear-gradient(135deg,#3a2c0e 0%,#0a0a0a 75%);background-size:cover;background-position:center;background-repeat:no-repeat}
 .prod .corpo{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
 .prod h3{margin:0;font-size:21px}
 .prod .def{margin:0;color:var(--cinza);font-size:15px}
@@ -106,7 +106,7 @@ details p{margin:0 0 18px;color:var(--cinza);font-size:15px}
 
 /* Sobre */
 .sobre{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
-.sobre .foto{border-radius:20px;aspect-ratio:4/5;background:#111 url("img/corretor.jpg") center/cover;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.sobre .foto{border-radius:20px;aspect-ratio:4/5;background:url("/img/corretor.jpg") center/cover no-repeat,linear-gradient(135deg,#3a2c0e 0%,#0a0a0a 75%);box-shadow:0 30px 60px rgba(0,0,0,.18)}
 .vant{display:grid;gap:18px;margin-top:26px}
 .vant div{display:flex;gap:14px}
 .vant b{display:block;font-size:16px}
