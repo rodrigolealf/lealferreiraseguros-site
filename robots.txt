@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lealferreiraseguros.com/sitemap.xml
